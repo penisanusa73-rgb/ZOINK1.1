@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BB",
+    "WW"
+  ],
+  "key": {
+    "B": "minecraft:light_blue_wool",
+    "W": "minecraft:white_wool"
+  },
+  "result": {
+    "id": "zoinkmod:furry_paws",
+    "count": 1
+  }
+}

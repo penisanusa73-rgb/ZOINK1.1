@@ -1,0 +1,11 @@
+{
+  "entity.zoinkmod.zoink": "Zoink",
+  "block.zoinkmod.zoink_egg": "Zoink's Right Egg",
+  "item.zoinkmod.zoink_egg": "Zoink's Right Egg",
+  "item.zoinkmod.furry_head": "Furry Head",
+  "item.zoinkmod.furry_paws": "Furry Paws",
+  "item.zoinkmod.cat_ear_headphones": "Cat-Ear Headphones",
+  "message.zoinkmod.tamed": "Zoink is wearing the full costume and is now your friend!",
+  "message.zoinkmod.stay": "Zoink stays here",
+  "message.zoinkmod.follow": "Zoink follows you"
+}

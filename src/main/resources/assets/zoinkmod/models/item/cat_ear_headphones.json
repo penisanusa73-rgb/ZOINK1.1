@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "zoinkmod:item/cat_ear_headphones"
+  }
+}

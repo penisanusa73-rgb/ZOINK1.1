@@ -1,0 +1,11 @@
+{
+  "entity.zoinkmod.zoink": "Зоинк",
+  "block.zoinkmod.zoink_egg": "Правое яйцо Зоинка",
+  "item.zoinkmod.zoink_egg": "Правое яйцо Зоинка",
+  "item.zoinkmod.furry_head": "Голова фурри",
+  "item.zoinkmod.furry_paws": "Лапы фурри",
+  "item.zoinkmod.cat_ear_headphones": "Наушники с кошачьими ушками",
+  "message.zoinkmod.tamed": "Зоинк в полном костюме и теперь твой друг!",
+  "message.zoinkmod.stay": "Зоинк остаётся на месте",
+  "message.zoinkmod.follow": "Зоинк идёт за тобой"
+}

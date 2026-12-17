@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BBB",
+    "WWW"
+  ],
+  "key": {
+    "B": "minecraft:light_blue_wool",
+    "W": "minecraft:white_wool"
+  },
+  "result": {
+    "id": "zoinkmod:furry_head",
+    "count": 1
+  }
+}

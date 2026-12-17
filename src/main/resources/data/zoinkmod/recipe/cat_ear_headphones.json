@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "PRP",
+    "R R"
+  ],
+  "key": {
+    "R": "minecraft:redstone",
+    "P": "minecraft:pink_terracotta"
+  },
+  "result": {
+    "id": "zoinkmod:cat_ear_headphones",
+    "count": 1
+  }
+}

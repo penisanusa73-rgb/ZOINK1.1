@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "hatch=0": {
+      "model": "zoinkmod:block/zoink_egg_0"
+    },
+    "hatch=1": {
+      "model": "zoinkmod:block/zoink_egg_1"
+    },
+    "hatch=2": {
+      "model": "zoinkmod:block/zoink_egg_2"
+    }
+  }
+}

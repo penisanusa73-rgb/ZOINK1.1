@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "zoinkmod",
+	"version": "${version}",
+	"name": "Zoink Mod",
+	"description": "Моб Зоинк: голубой кубик с белым кубом, парящим внутри. Живёт в пустыне рядом с заброшенными храмами. Приручается фурри-костюмом.",
+	"authors": [
+		"You"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.zoinkmod.ZoinkMod"
+		],
+		"client": [
+			"com.example.zoinkmod.client.ZoinkModClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
